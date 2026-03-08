@@ -1,0 +1,107 @@
+{
+  "tiny": {
+    "total_samples": 221,
+    "unique_videos": 147,
+    "class_distribution": {
+      "Dissimulation sac": 95,
+      "Normal": 116,
+      "Dissimulation haut du corps": 7,
+      "Dissimulation bas du corps": 3
+    },
+    "class_ratios": {
+      "Dissimulation sac": 0.4298642533936652,
+      "Normal": 0.5248868778280543,
+      "Dissimulation haut du corps": 0.03167420814479638,
+      "Dissimulation bas du corps": 0.013574660633484163
+    },
+    "samples_per_video": {
+      "mean": 1.5034013605442176,
+      "std": 1.1088644044612226,
+      "max": 9
+    }
+  },
+  "small": {
+    "total_samples": 771,
+    "unique_videos": 497,
+    "class_distribution": {
+      "Dissimulation sac": 333,
+      "Normal": 400,
+      "Dissimulation haut du corps": 26,
+      "Dissimulation bas du corps": 12
+    },
+    "class_ratios": {
+      "Dissimulation sac": 0.43190661478599224,
+      "Normal": 0.5188067444876784,
+      "Dissimulation haut du corps": 0.03372243839169909,
+      "Dissimulation bas du corps": 0.01556420233463035
+    },
+    "samples_per_video": {
+      "mean": 1.551307847082495,
+      "std": 1.3268179888939964,
+      "max": 16
+    }
+  },
+  "medium": {
+    "total_samples": 3066,
+    "unique_videos": 1997,
+    "class_distribution": {
+      "Normal": 1601,
+      "Dissimulation sac": 1290,
+      "Dissimulation bas du corps": 60,
+      "Dissimulation haut du corps": 115
+    },
+    "class_ratios": {
+      "Normal": 0.5221787345075016,
+      "Dissimulation sac": 0.4207436399217221,
+      "Dissimulation bas du corps": 0.019569471624266144,
+      "Dissimulation haut du corps": 0.03750815394651011
+    },
+    "samples_per_video": {
+      "mean": 1.5353029544316474,
+      "std": 1.2064675365426878,
+      "max": 11
+    }
+  },
+  "large": {
+    "total_samples": 12447,
+    "unique_videos": 7997,
+    "class_distribution": {
+      "Dissimulation sac": 5321,
+      "Normal": 6474,
+      "Dissimulation haut du corps": 438,
+      "Dissimulation bas du corps": 214
+    },
+    "class_ratios": {
+      "Dissimulation sac": 0.4274925684903993,
+      "Normal": 0.5201253314051578,
+      "Dissimulation haut du corps": 0.03518920221740179,
+      "Dissimulation bas du corps": 0.017192897887041054
+    },
+    "samples_per_video": {
+      "mean": 1.5564586720020008,
+      "std": 1.23066559851962,
+      "max": 18
+    }
+  },
+  "full": {
+    "total_samples": 33856,
+    "unique_videos": 23195,
+    "class_distribution": {
+      "Dissimulation sac": 17937,
+      "Normal": 13542,
+      "Dissimulation haut du corps": 1570,
+      "Dissimulation bas du corps": 807
+    },
+    "class_ratios": {
+      "Dissimulation sac": 0.5298026937618148,
+      "Normal": 0.39998818525519847,
+      "Dissimulation haut du corps": 0.046372873345935726,
+      "Dissimulation bas du corps": 0.02383624763705104
+    },
+    "samples_per_video": {
+      "mean": 1.4596249191636128,
+      "std": 1.1121802807083851,
+      "max": 18
+    }
+  }
+}

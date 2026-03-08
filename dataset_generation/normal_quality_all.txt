@@ -1,0 +1,16 @@
+Normal Span Mining Quality Report - ALL Videos
+============================================================
+
+Total videos processed: 31999
+Videos with Normal spans: 15760
+Total spans generated: 38985
+
+Spans by source:
+  empty_grounding_video: 16153 (41.4%)
+  bystander_before_action: 3146 (8.1%)
+  bystander_during_action: 16703 (42.8%)
+  bystander_after_action: 2983 (7.7%)
+
+Filtered by quality: 57630
+Filtered by duration: 0
+Filtered by quota: 299

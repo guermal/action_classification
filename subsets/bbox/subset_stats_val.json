@@ -1,0 +1,23 @@
+{
+  "full": {
+    "total_samples": 8456,
+    "unique_videos": 6143,
+    "class_distribution": {
+      "Dissimulation sac": 4469,
+      "Normal": 3382,
+      "Dissimulation haut du corps": 395,
+      "Dissimulation bas du corps": 210
+    },
+    "class_ratios": {
+      "Dissimulation sac": 0.5285004730368968,
+      "Normal": 0.3999526963103122,
+      "Dissimulation haut du corps": 0.0467123935666982,
+      "Dissimulation bas du corps": 0.024834437086092714
+    },
+    "samples_per_video": {
+      "mean": 1.3765261272993652,
+      "std": 0.8839641695390746,
+      "max": 13
+    }
+  }
+}

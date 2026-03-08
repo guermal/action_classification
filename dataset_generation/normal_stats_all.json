@@ -1,0 +1,14 @@
+{
+  "total_videos": 31999,
+  "videos_with_normal": 15760,
+  "total_spans_generated": 38985,
+  "spans_by_source": {
+    "empty_grounding_video": 16153,
+    "bystander_before_action": 3146,
+    "bystander_during_action": 16703,
+    "bystander_after_action": 2983
+  },
+  "spans_filtered_quality": 57630,
+  "spans_filtered_duration": 0,
+  "spans_filtered_quota": 299
+}

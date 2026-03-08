@@ -1,0 +1,575 @@
+2025-10-06 13:00:36,027 - INFO - Starting Action Classification Loader Test
+2025-10-06 13:00:36,028 - INFO - ==================================================
+2025-10-06 13:00:36,028 - INFO - Initializing loader for train split, tiny subset...
+2025-10-06 13:00:59,089 - INFO - Loading labels for train split, tiny subset: 164 videos
+2025-10-06 13:00:59,125 - INFO - Found credentials from IAM Role: ec2-dev-mohammed
+2025-10-06 13:01:21,439 - INFO - Loader initialized successfully: {'split': 'train', 'subset': 'tiny', 'total_samples': 189, 'unique_videos': 163, 'work_memory_length': 16, 'work_memory_sample_rate': 1}
+2025-10-06 13:01:21,439 - INFO - Testing 50 samples out of 189 total samples...
+2025-10-06 13:01:23,714 - INFO - Sample 0: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 2.27s
+2025-10-06 13:01:27,445 - INFO - Sample 1: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 3.73s
+2025-10-06 13:01:32,014 - INFO - Sample 2: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 4.57s
+2025-10-06 13:01:35,768 - INFO - Sample 3: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 3.75s
+2025-10-06 13:01:42,633 - INFO - Sample 4: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 6.86s
+2025-10-06 13:01:44,196 - ERROR - No frames loaded for theft_fr-carr-08000-carre-15_2022-06-15_cam_21_17h57m55s_exploitable_sequence_0_split_0 track 396
+2025-10-06 13:01:44,196 - ERROR - DEBUG: work_indices length: 16
+2025-10-06 13:01:44,197 - ERROR - DEBUG: work_indices: [316 317 318 319 320 321 322 323 324 325 326 327 328 329 330 331]
+2025-10-06 13:01:44,197 - ERROR - DEBUG: action_start: 12.0, action_end: 14.0
+2025-10-06 13:01:44,197 - ERROR - DEBUG: video_fps: 25.025025025025027, video_total_frames: 500.0
+2025-10-06 13:01:44,201 - ERROR - Sample 5: FAILED - 'NoneType' object has no attribute 'shape'
+2025-10-06 13:01:54,607 - INFO - Sample 6: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 10.41s
+2025-10-06 13:02:30,944 - INFO - Sample 7: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 36.34s
+2025-10-06 13:02:38,813 - INFO - Sample 8: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 2, Time: 7.87s
+2025-10-06 13:02:41,303 - INFO - Sample 9: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 2.49s
+2025-10-06 13:02:41,303 - INFO - Progress: 10/50 samples tested
+2025-10-06 13:02:46,720 - INFO - Sample 10: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 5.42s
+2025-10-06 13:02:53,525 - INFO - Sample 11: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 6.80s
+2025-10-06 13:03:12,044 - INFO - Sample 12: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 18.52s
+2025-10-06 13:03:20,606 - INFO - Sample 13: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 8.56s
+2025-10-06 13:03:35,324 - INFO - Sample 14: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 14.72s
+2025-10-06 13:03:38,277 - INFO - Sample 15: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 2.95s
+2025-10-06 13:03:41,983 - INFO - Sample 16: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 3.70s
+2025-10-06 13:03:53,889 - INFO - Sample 17: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 11.91s
+2025-10-06 13:03:59,079 - ERROR - No frames loaded for 0fd3a78e-2958-516f-a419-034f8e673a76_exploitable_sequence_0_split_0 track 565
+2025-10-06 13:03:59,079 - ERROR - DEBUG: work_indices length: 16
+2025-10-06 13:03:59,079 - ERROR - DEBUG: work_indices: [461 462 463 464 465 466 467 468 469 470 471 472 473 474 475 476]
+2025-10-06 13:03:59,080 - ERROR - DEBUG: action_start: 15.0, action_end: 18.0
+2025-10-06 13:03:59,080 - ERROR - DEBUG: video_fps: 30.47185201145003, video_total_frames: 660.0
+2025-10-06 13:03:59,084 - ERROR - Sample 18: FAILED - 'NoneType' object has no attribute 'shape'
+2025-10-06 13:04:00,811 - INFO - Sample 19: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 1.73s
+2025-10-06 13:04:00,811 - INFO - Progress: 20/50 samples tested
+2025-10-06 13:04:02,849 - INFO - Sample 20: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 2.04s
+2025-10-06 13:04:15,461 - INFO - Sample 21: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 12.61s
+2025-10-06 13:04:21,049 - INFO - Sample 22: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 2, Time: 5.59s
+2025-10-06 13:04:22,496 - INFO - Sample 23: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 1.45s
+2025-10-06 13:04:26,979 - INFO - Sample 24: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 4.48s
+2025-10-06 13:04:32,048 - INFO - Sample 25: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 5.07s
+2025-10-06 13:04:34,356 - INFO - Sample 26: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 2.31s
+2025-10-06 13:04:40,304 - INFO - Sample 27: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 5.95s
+2025-10-06 13:04:46,805 - INFO - Sample 28: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 6.50s
+2025-10-06 13:04:48,992 - INFO - Sample 29: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 2, Time: 2.19s
+2025-10-06 13:04:48,992 - INFO - Progress: 30/50 samples tested
+2025-10-06 13:04:52,165 - INFO - Sample 30: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 3.17s
+2025-10-06 13:04:58,072 - ERROR - No frames loaded for theft_g20-clichy_2020-11-12_cam_9_18h50m02s_exploitable_sequence_0_split_0 track 1
+2025-10-06 13:04:58,072 - ERROR - DEBUG: work_indices length: 16
+2025-10-06 13:04:58,072 - ERROR - DEBUG: work_indices: [199 200 201 202 203 204 205 206 207 208 209 210 211 212 213 214]
+2025-10-06 13:04:58,072 - ERROR - DEBUG: action_start: 2.0, action_end: 12.0
+2025-10-06 13:04:58,072 - ERROR - DEBUG: video_fps: 25.0, video_total_frames: 425.0
+2025-10-06 13:04:58,076 - ERROR - Sample 31: FAILED - 'NoneType' object has no attribute 'shape'
+2025-10-06 13:05:00,436 - INFO - Sample 32: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 2.36s
+2025-10-06 13:05:07,889 - INFO - Sample 33: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 7.45s
+2025-10-06 13:05:09,882 - INFO - Sample 34: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 1.99s
+2025-10-06 13:05:13,909 - INFO - Sample 35: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 4.03s
+2025-10-06 13:05:20,590 - INFO - Sample 36: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 6.68s
+2025-10-06 13:05:30,357 - INFO - Sample 37: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 9.77s
+2025-10-06 13:05:33,248 - INFO - Sample 38: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 2.89s
+2025-10-06 13:05:42,631 - INFO - Sample 39: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 9.38s
+2025-10-06 13:05:42,631 - INFO - Progress: 40/50 samples tested
+2025-10-06 13:05:54,353 - INFO - Sample 40: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 11.72s
+2025-10-06 13:06:12,354 - INFO - Sample 41: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 2, Time: 18.00s
+2025-10-06 13:06:28,806 - INFO - Sample 42: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 2, Time: 16.45s
+2025-10-06 13:06:36,019 - INFO - Sample 43: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 7.21s
+2025-10-06 13:07:11,753 - INFO - Sample 44: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 35.73s
+2025-10-06 13:07:21,548 - INFO - Sample 45: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 9.79s
+2025-10-06 13:07:31,009 - INFO - Sample 46: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 9.46s
+2025-10-06 13:07:35,744 - INFO - Sample 47: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 2, Time: 4.73s
+2025-10-06 13:07:42,277 - INFO - Sample 48: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 2, Time: 6.53s
+2025-10-06 13:07:45,979 - INFO - Sample 49: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 3.70s
+2025-10-06 13:07:45,980 - INFO - Progress: 50/50 samples tested
+2025-10-06 13:07:45,980 - INFO - Testing data consistency...
+2025-10-06 13:07:45,980 - INFO - Unique frame shapes found: {'torch.Size([16, 3, 224, 224])'}
+2025-10-06 13:07:45,981 - INFO - Shapes matching expected (16, 3, 224, 224): 47/47
+2025-10-06 13:07:45,981 - INFO - Testing error handling...
+2025-10-06 13:07:45,981 - ERROR - Error getting item 189: list index out of range
+2025-10-06 13:07:45,982 - WARNING - Expected error for invalid index, but got result
+2025-10-06 13:07:48,198 - WARNING - Expected error for negative index, but got result
+2025-10-06 13:07:48,198 - INFO - ==================================================
+2025-10-06 13:07:48,198 - INFO - TEST RESULTS SUMMARY
+2025-10-06 13:07:48,199 - INFO - ==================================================
+2025-10-06 13:07:48,199 - INFO - Total samples tested: 189
+2025-10-06 13:07:48,199 - INFO - Successful samples: 47
+2025-10-06 13:07:48,199 - INFO - Failed samples: 3
+2025-10-06 13:07:48,199 - INFO - Success rate: 24.87%
+2025-10-06 13:07:48,199 - INFO - Average processing time: 7.91s
+2025-10-06 13:07:48,199 - INFO - Class distribution: {'Dissimulation sac': 40, 'Dissimulation haut du corps': 7}
+2025-10-06 13:07:48,199 - WARNING - First few errors: [{'index': 5, 'error': "'NoneType' object has no attribute 'shape'"}, {'index': 18, 'error': "'NoneType' object has no attribute 'shape'"}, {'index': 31, 'error': "'NoneType' object has no attribute 'shape'"}]
+2025-10-06 13:07:48,712 - INFO - Visualization saved to test_results/
+2025-10-06 13:07:48,712 - INFO - Test completed successfully!
+2025-10-06 13:07:48,714 - INFO - Loader cleaned up
+2025-10-06 13:34:46,946 - INFO - Starting Action Classification Loader Test
+2025-10-06 13:34:46,947 - INFO - ==================================================
+2025-10-06 13:34:46,947 - INFO - Initializing loader for train split, tiny subset...
+2025-10-06 13:35:05,833 - INFO - Loading labels for train split, tiny subset: 164 videos
+2025-10-06 13:35:05,853 - INFO - Found credentials from IAM Role: ec2-dev-mohammed
+2025-10-06 13:35:21,058 - INFO - Loader initialized successfully: {'split': 'train', 'subset': 'tiny', 'total_samples': 189, 'unique_videos': 163, 'work_memory_length': 16, 'work_memory_sample_rate': 1}
+2025-10-06 13:35:21,059 - INFO - Testing 50 samples out of 189 total samples...
+2025-10-06 13:35:23,681 - INFO - Sample 0: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 2.62s
+2025-10-06 13:35:27,424 - INFO - Sample 1: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 3.74s
+2025-10-06 13:35:31,905 - INFO - Sample 2: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 4.48s
+2025-10-06 13:35:36,071 - INFO - Sample 3: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 4.17s
+2025-10-06 13:35:42,202 - INFO - Sample 4: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 6.13s
+2025-10-06 13:35:42,554 - ERROR - No frames with track 396 between frames 300-350 for theft_fr-carr-08000-carre-15_2022-06-15_cam_21_17h57m55s_exploitable_sequence_0_split_0
+2025-10-06 13:35:42,555 - ERROR - Error getting cropped frames for theft_fr-carr-08000-carre-15_2022-06-15_cam_21_17h57m55s_exploitable_sequence_0_split_0: No frames with track 396 between frames 300-350 for theft_fr-carr-08000-carre-15_2022-06-15_cam_21_17h57m55s_exploitable_sequence_0_split_0
+2025-10-06 13:35:42,555 - ERROR - Error getting item 5: No frames with track 396 between frames 300-350 for theft_fr-carr-08000-carre-15_2022-06-15_cam_21_17h57m55s_exploitable_sequence_0_split_0
+2025-10-06 13:35:42,560 - INFO - Sample 5: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 0, Time: 0.36s
+2025-10-06 13:35:53,735 - INFO - Sample 6: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 11.17s
+2025-10-06 13:36:17,107 - INFO - Sample 7: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 23.37s
+2025-10-06 13:36:24,847 - INFO - Sample 8: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 2, Time: 7.74s
+2025-10-06 13:36:26,381 - INFO - Sample 9: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 1.53s
+2025-10-06 13:36:26,381 - INFO - Progress: 10/50 samples tested
+2025-10-06 13:36:31,850 - INFO - Sample 10: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 5.47s
+2025-10-06 13:36:38,607 - INFO - Sample 11: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 6.76s
+2025-10-06 13:36:59,442 - INFO - Sample 12: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 20.83s
+2025-10-06 13:37:05,590 - INFO - Sample 13: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 6.15s
+2025-10-06 13:37:17,071 - INFO - Sample 14: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 11.48s
+2025-10-06 13:37:20,184 - INFO - Sample 15: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 3.11s
+2025-10-06 13:37:25,478 - INFO - Sample 16: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 5.29s
+2025-10-06 13:37:46,861 - INFO - Sample 17: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 21.38s
+2025-10-06 13:37:51,054 - INFO - Sample 18: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 4.19s
+2025-10-06 13:37:52,892 - INFO - Sample 19: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 1.84s
+2025-10-06 13:37:52,893 - INFO - Progress: 20/50 samples tested
+2025-10-06 13:37:54,992 - INFO - Sample 20: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 2.10s
+2025-10-06 13:38:05,683 - INFO - Sample 21: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 10.69s
+2025-10-06 13:38:10,299 - INFO - Sample 22: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 2, Time: 4.62s
+2025-10-06 13:38:11,810 - INFO - Sample 23: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 1.51s
+2025-10-06 13:38:16,382 - INFO - Sample 24: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 4.57s
+2025-10-06 13:38:21,691 - INFO - Sample 25: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 5.31s
+2025-10-06 13:38:24,107 - INFO - Sample 26: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 2.42s
+2025-10-06 13:38:30,267 - INFO - Sample 27: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 6.16s
+2025-10-06 13:38:36,883 - INFO - Sample 28: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 6.61s
+2025-10-06 13:38:38,943 - INFO - Sample 29: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 2, Time: 2.06s
+2025-10-06 13:38:38,944 - INFO - Progress: 30/50 samples tested
+2025-10-06 13:38:42,363 - INFO - Sample 30: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 3.42s
+2025-10-06 13:38:46,179 - INFO - Sample 31: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 2, Time: 3.82s
+2025-10-06 13:38:48,608 - INFO - Sample 32: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 2.43s
+2025-10-06 13:38:57,219 - INFO - Sample 33: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 8.61s
+2025-10-06 13:38:59,239 - INFO - Sample 34: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 2.02s
+2025-10-06 13:39:03,441 - INFO - Sample 35: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 4.20s
+2025-10-06 13:39:09,952 - INFO - Sample 36: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 6.51s
+2025-10-06 13:39:20,239 - INFO - Sample 37: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 10.29s
+2025-10-06 13:39:22,402 - INFO - Sample 38: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 2.16s
+2025-10-06 13:39:31,574 - INFO - Sample 39: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 9.17s
+2025-10-06 13:39:31,574 - INFO - Progress: 40/50 samples tested
+2025-10-06 13:39:39,321 - INFO - Sample 40: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 7.75s
+2025-10-06 13:39:52,888 - INFO - Sample 41: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 2, Time: 13.57s
+2025-10-06 13:40:13,565 - INFO - Sample 42: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 2, Time: 20.68s
+2025-10-06 13:40:20,202 - INFO - Sample 43: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 6.64s
+2025-10-06 13:40:53,852 - INFO - Sample 44: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 33.65s
+2025-10-06 13:41:05,270 - INFO - Sample 45: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 11.42s
+2025-10-06 13:41:15,131 - INFO - Sample 46: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 9.86s
+2025-10-06 13:41:20,508 - INFO - Sample 47: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 2, Time: 5.38s
+2025-10-06 13:41:27,787 - INFO - Sample 48: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 2, Time: 7.28s
+2025-10-06 13:41:32,570 - INFO - Sample 49: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 4.78s
+2025-10-06 13:41:32,570 - INFO - Progress: 50/50 samples tested
+2025-10-06 13:41:32,571 - INFO - Testing data consistency...
+2025-10-06 13:41:32,571 - INFO - Unique frame shapes found: {'torch.Size([16, 3, 224, 224])'}
+2025-10-06 13:41:32,571 - INFO - Shapes matching expected (16, 3, 224, 224): 50/50
+2025-10-06 13:41:32,571 - INFO - Testing error handling...
+2025-10-06 13:41:32,571 - ERROR - Error getting item 189: list index out of range
+2025-10-06 13:41:32,572 - WARNING - Expected error for invalid index, but got result
+2025-10-06 13:41:35,380 - WARNING - Expected error for negative index, but got result
+2025-10-06 13:41:35,381 - INFO - ==================================================
+2025-10-06 13:41:35,382 - INFO - TEST RESULTS SUMMARY
+2025-10-06 13:41:35,382 - INFO - ==================================================
+2025-10-06 13:41:35,382 - INFO - Total samples tested: 189
+2025-10-06 13:41:35,382 - INFO - Successful samples: 50
+2025-10-06 13:41:35,382 - INFO - Failed samples: 0
+2025-10-06 13:41:35,383 - INFO - Success rate: 26.46%
+2025-10-06 13:41:35,383 - INFO - Average processing time: 7.43s
+2025-10-06 13:41:35,383 - INFO - Class distribution: {'Dissimulation sac': 42, 'Dissimulation haut du corps': 8}
+2025-10-06 13:41:35,855 - INFO - Visualization saved to test_results/
+2025-10-06 13:41:35,856 - INFO - Test completed successfully!
+2025-10-06 13:41:35,860 - INFO - Loader cleaned up
+2025-10-06 19:16:35,398 - INFO - Starting Action Classification Loader Test
+2025-10-06 19:16:35,399 - INFO - ==================================================
+2025-10-06 19:16:35,399 - INFO - Initializing loader for train split, tiny subset...
+2025-10-06 19:16:35,424 - INFO - Loaded precomputed: index entries=188, samples=188
+2025-10-06 19:16:35,424 - INFO - Loader initialized successfully: {'split': 'train', 'subset': 'tiny', 'total_samples': 188, 'unique_videos': 162, 'work_memory_length': 16, 'work_memory_sample_rate': 1}
+2025-10-06 19:16:35,424 - INFO - Testing 50 samples out of 188 total samples...
+2025-10-06 19:16:35,442 - INFO - Found credentials from IAM Role: ec2-dev-mohammed
+2025-10-06 19:16:37,095 - INFO - Sample 0: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 1.67s
+2025-10-06 19:16:38,864 - INFO - Sample 1: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 1.77s
+2025-10-06 19:16:40,955 - INFO - Sample 2: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 2.09s
+2025-10-06 19:16:43,181 - INFO - Sample 3: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 2.23s
+2025-10-06 19:16:46,037 - INFO - Sample 4: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 2.86s
+2025-10-06 19:16:51,275 - INFO - Sample 5: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 5.24s
+2025-10-06 19:17:01,641 - INFO - Sample 6: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 10.37s
+2025-10-06 19:17:05,352 - INFO - Sample 7: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 2, Time: 3.71s
+2025-10-06 19:17:06,245 - INFO - Sample 8: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 0.89s
+2025-10-06 19:17:09,179 - INFO - Sample 9: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 2.93s
+2025-10-06 19:17:09,181 - INFO - Progress: 10/50 samples tested
+2025-10-06 19:17:12,578 - INFO - Sample 10: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 3.40s
+2025-10-06 19:17:22,601 - INFO - Sample 11: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 10.02s
+2025-10-06 19:17:26,045 - INFO - Sample 12: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 3.44s
+2025-10-06 19:17:32,200 - INFO - Sample 13: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 6.15s
+2025-10-06 19:17:33,557 - INFO - Sample 14: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 1.36s
+2025-10-06 19:17:36,127 - INFO - Sample 15: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 2.57s
+2025-10-06 19:17:47,326 - INFO - Sample 16: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 11.20s
+2025-10-06 19:17:49,331 - INFO - Sample 17: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 2.00s
+2025-10-06 19:17:50,331 - INFO - Sample 18: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 1.00s
+2025-10-06 19:17:51,415 - INFO - Sample 19: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 1.08s
+2025-10-06 19:17:51,415 - INFO - Progress: 20/50 samples tested
+2025-10-06 19:17:56,436 - INFO - Sample 20: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 5.02s
+2025-10-06 19:17:59,085 - INFO - Sample 21: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 2, Time: 2.65s
+2025-10-06 19:18:00,065 - INFO - Sample 22: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 0.98s
+2025-10-06 19:18:02,115 - INFO - Sample 23: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 2.05s
+2025-10-06 19:18:04,340 - INFO - Sample 24: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 2.22s
+2025-10-06 19:18:05,945 - INFO - Sample 25: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 1.61s
+2025-10-06 19:18:09,173 - INFO - Sample 26: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 3.23s
+2025-10-06 19:18:12,580 - INFO - Sample 27: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 3.41s
+2025-10-06 19:18:13,730 - INFO - Sample 28: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 2, Time: 1.15s
+2025-10-06 19:18:15,491 - INFO - Sample 29: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 1.76s
+2025-10-06 19:18:15,492 - INFO - Progress: 30/50 samples tested
+2025-10-06 19:18:17,126 - INFO - Sample 30: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 2, Time: 1.63s
+2025-10-06 19:18:18,676 - INFO - Sample 31: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 1.55s
+2025-10-06 19:18:23,472 - INFO - Sample 32: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 4.80s
+2025-10-06 19:18:24,740 - INFO - Sample 33: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 1.27s
+2025-10-06 19:18:27,048 - INFO - Sample 34: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 2.31s
+2025-10-06 19:18:30,338 - INFO - Sample 35: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 3.29s
+2025-10-06 19:18:35,158 - INFO - Sample 36: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 4.82s
+2025-10-06 19:18:36,385 - INFO - Sample 37: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 1.23s
+2025-10-06 19:18:41,222 - INFO - Sample 38: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 4.84s
+2025-10-06 19:18:45,141 - INFO - Sample 39: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 3.92s
+2025-10-06 19:18:45,141 - INFO - Progress: 40/50 samples tested
+2025-10-06 19:18:51,632 - INFO - Sample 40: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 2, Time: 6.49s
+2025-10-06 19:18:59,941 - INFO - Sample 41: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 2, Time: 8.31s
+2025-10-06 19:19:02,907 - INFO - Sample 42: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 2.96s
+2025-10-06 19:19:20,424 - INFO - Sample 43: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 17.52s
+2025-10-06 19:19:25,767 - INFO - Sample 44: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 5.34s
+2025-10-06 19:19:30,259 - INFO - Sample 45: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 4.49s
+2025-10-06 19:19:33,060 - INFO - Sample 46: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 2, Time: 2.80s
+2025-10-06 19:19:36,532 - INFO - Sample 47: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 2, Time: 3.47s
+2025-10-06 19:19:38,603 - INFO - Sample 48: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 2.07s
+2025-10-06 19:19:41,386 - INFO - Sample 49: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 2.78s
+2025-10-06 19:19:41,386 - INFO - Progress: 50/50 samples tested
+2025-10-06 19:19:41,386 - INFO - Testing data consistency...
+2025-10-06 19:19:41,386 - INFO - Unique frame shapes found: {'torch.Size([16, 3, 224, 224])'}
+2025-10-06 19:19:41,386 - INFO - Shapes matching expected (16, 3, 224, 224): 50/50
+2025-10-06 19:19:41,386 - INFO - Testing error handling...
+2025-10-06 19:19:41,386 - ERROR - Error getting item 188: list index out of range
+2025-10-06 19:19:41,390 - WARNING - Expected error for invalid index, but got result
+2025-10-06 19:19:42,838 - WARNING - Expected error for negative index, but got result
+2025-10-06 19:19:42,841 - INFO - ==================================================
+2025-10-06 19:19:42,841 - INFO - TEST RESULTS SUMMARY
+2025-10-06 19:19:42,841 - INFO - ==================================================
+2025-10-06 19:19:42,841 - INFO - Total samples tested: 188
+2025-10-06 19:19:42,841 - INFO - Successful samples: 50
+2025-10-06 19:19:42,841 - INFO - Failed samples: 0
+2025-10-06 19:19:42,841 - INFO - Success rate: 26.60%
+2025-10-06 19:19:42,841 - INFO - Average processing time: 3.72s
+2025-10-06 19:19:42,841 - INFO - Class distribution: {'Dissimulation sac': 42, 'Dissimulation haut du corps': 8}
+2025-10-06 19:19:43,451 - INFO - Visualization saved to test_results/
+2025-10-06 19:19:43,451 - INFO - Test completed successfully!
+2025-10-06 19:19:43,453 - INFO - Loader cleaned up
+2025-10-07 08:08:38,679 - INFO - Starting Action Classification Loader Test
+2025-10-07 08:08:38,680 - INFO - ==================================================
+2025-10-07 08:08:38,680 - INFO - Initializing loader for train split, tiny subset...
+2025-10-07 08:08:38,939 - INFO - Loaded precomputed: index entries=20311, samples=188
+2025-10-07 08:08:38,940 - INFO - Loader initialized successfully: {'split': 'train', 'subset': 'tiny', 'total_samples': 188, 'unique_videos': 162, 'work_memory_length': 16, 'work_memory_sample_rate': 1}
+2025-10-07 08:08:38,940 - INFO - Testing 50 samples out of 188 total samples...
+2025-10-07 08:08:38,958 - INFO - Found credentials from IAM Role: ec2-dev-mohammed
+2025-10-07 08:08:45,505 - INFO - Sample 0: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 6.57s
+2025-10-07 08:08:46,701 - INFO - Sample 1: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 4, Time: 1.19s
+2025-10-07 08:08:50,341 - INFO - Sample 2: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 3.64s
+2025-10-07 08:08:55,799 - INFO - Sample 3: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 5.46s
+2025-10-07 08:08:59,531 - INFO - Sample 4: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 2, Time: 3.73s
+2025-10-07 08:09:00,860 - INFO - Sample 5: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 1.33s
+2025-10-07 08:09:04,338 - INFO - Sample 6: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 3.48s
+2025-10-07 08:09:07,410 - INFO - Sample 7: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 3.07s
+2025-10-07 08:09:12,331 - INFO - Sample 8: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 4.92s
+2025-10-07 08:09:15,971 - INFO - Sample 9: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 3.64s
+2025-10-07 08:09:15,971 - INFO - Progress: 10/50 samples tested
+2025-10-07 08:09:18,266 - INFO - Sample 10: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 2.29s
+2025-10-07 08:09:21,550 - INFO - Sample 11: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 3.28s
+2025-10-07 08:09:27,336 - INFO - Sample 12: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 5.79s
+2025-10-07 08:09:29,742 - INFO - Sample 13: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 2.41s
+2025-10-07 08:09:31,531 - INFO - Sample 14: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 1.79s
+2025-10-07 08:09:34,670 - INFO - Sample 15: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 3.14s
+2025-10-07 08:09:36,411 - INFO - Sample 16: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 1.74s
+2025-10-07 08:09:38,868 - INFO - Sample 17: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 2.46s
+2025-10-07 08:09:40,335 - INFO - Sample 18: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 1.47s
+2025-10-07 08:09:42,120 - INFO - Sample 19: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 1.78s
+2025-10-07 08:09:42,120 - INFO - Progress: 20/50 samples tested
+2025-10-07 08:09:52,423 - INFO - Sample 20: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 10.30s
+2025-10-07 08:09:54,353 - INFO - Sample 21: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 2, Time: 1.93s
+2025-10-07 08:09:56,100 - INFO - Sample 22: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 4, Time: 1.75s
+2025-10-07 08:09:58,874 - INFO - Sample 23: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 2.77s
+2025-10-07 08:10:00,652 - INFO - Sample 24: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 1.78s
+2025-10-07 08:10:07,153 - INFO - Sample 25: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 2, Time: 6.50s
+2025-10-07 08:10:14,914 - INFO - Sample 26: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 2, Time: 7.76s
+2025-10-07 08:10:18,017 - INFO - Sample 27: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 3.10s
+2025-10-07 08:10:20,311 - INFO - Sample 28: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 2.29s
+2025-10-07 08:10:22,101 - INFO - Starting Action Classification Loader Test
+2025-10-07 08:10:22,101 - INFO - ==================================================
+2025-10-07 08:10:22,101 - INFO - Initializing loader for train split, tiny subset...
+2025-10-07 08:10:22,349 - INFO - Sample 29: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 4, Time: 2.04s
+2025-10-07 08:10:22,349 - INFO - Progress: 30/50 samples tested
+2025-10-07 08:10:22,393 - INFO - Loaded precomputed: index entries=20311, samples=188
+2025-10-07 08:10:22,393 - INFO - Loader initialized successfully: {'split': 'train', 'subset': 'tiny', 'total_samples': 188, 'unique_videos': 162, 'work_memory_length': 16, 'work_memory_sample_rate': 1}
+2025-10-07 08:10:22,394 - INFO - Testing 188 samples out of 188 total samples...
+2025-10-07 08:10:22,411 - INFO - Found credentials from IAM Role: ec2-dev-mohammed
+2025-10-07 08:10:28,520 - INFO - Sample 30: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 6.17s
+2025-10-07 08:10:30,575 - INFO - Sample 0: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 8.18s
+2025-10-07 08:10:32,189 - INFO - Sample 1: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 4, Time: 1.61s
+2025-10-07 08:10:32,658 - INFO - Sample 31: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 2, Time: 4.14s
+2025-10-07 08:10:36,097 - INFO - Sample 2: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 3.91s
+2025-10-07 08:10:42,749 - INFO - Sample 3: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 6.65s
+2025-10-07 08:10:45,476 - INFO - Sample 32: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 12.82s
+2025-10-07 08:10:47,353 - INFO - Sample 4: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 2, Time: 4.60s
+2025-10-07 08:10:47,564 - INFO - Sample 33: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 2.09s
+2025-10-07 08:10:48,624 - INFO - Sample 5: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 1.27s
+2025-10-07 08:10:53,342 - INFO - Sample 6: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 4.72s
+2025-10-07 08:10:53,760 - INFO - Sample 34: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 6.20s
+2025-10-07 08:10:56,620 - INFO - Sample 7: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 3.28s
+2025-10-07 08:10:57,132 - INFO - Sample 35: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 3.37s
+2025-10-07 08:11:01,525 - INFO - Sample 36: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 4.39s
+2025-10-07 08:11:02,788 - INFO - Sample 8: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 6.17s
+2025-10-07 08:11:04,730 - INFO - Sample 37: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 3.20s
+2025-10-07 08:11:07,593 - INFO - Sample 9: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 4.80s
+2025-10-07 08:11:07,594 - INFO - Progress: 10/188 samples tested
+2025-10-07 08:11:07,742 - INFO - Sample 38: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 3.01s
+2025-10-07 08:11:10,289 - INFO - Sample 10: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 2.69s
+2025-10-07 08:11:10,786 - INFO - Sample 39: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 3.04s
+2025-10-07 08:11:10,787 - INFO - Progress: 40/50 samples tested
+2025-10-07 08:11:14,162 - INFO - Sample 40: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 3.38s
+2025-10-07 08:11:14,868 - INFO - Sample 11: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 4.58s
+2025-10-07 08:11:16,084 - INFO - Sample 41: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 1.92s
+2025-10-07 08:11:19,541 - INFO - Sample 42: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 3.46s
+2025-10-07 08:11:22,834 - INFO - Sample 12: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 7.97s
+2025-10-07 08:11:24,110 - INFO - Sample 43: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 4.57s
+2025-10-07 08:11:25,837 - INFO - Sample 13: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 3.00s
+2025-10-07 08:11:28,139 - INFO - Sample 14: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 2.30s
+2025-10-07 08:11:31,171 - INFO - Sample 44: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 7.06s
+2025-10-07 08:11:32,234 - INFO - Sample 15: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 4.09s
+2025-10-07 08:11:34,594 - INFO - Sample 16: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 2.36s
+2025-10-07 08:11:37,864 - INFO - Sample 17: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 3.27s
+2025-10-07 08:11:37,956 - INFO - Sample 45: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 6.79s
+2025-10-07 08:11:40,438 - INFO - Sample 18: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 2.57s
+2025-10-07 08:11:40,559 - INFO - Sample 46: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 2.60s
+2025-10-07 08:11:42,406 - INFO - Sample 47: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 1.85s
+2025-10-07 08:11:42,563 - INFO - Sample 19: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 2.12s
+2025-10-07 08:11:42,563 - INFO - Progress: 20/188 samples tested
+2025-10-07 08:11:45,505 - INFO - Sample 48: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 3.10s
+2025-10-07 08:11:52,578 - INFO - Sample 49: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 2, Time: 7.07s
+2025-10-07 08:11:52,578 - INFO - Progress: 50/50 samples tested
+2025-10-07 08:11:52,578 - INFO - Testing data consistency...
+2025-10-07 08:11:52,579 - INFO - Unique frame shapes found: {'torch.Size([16, 3, 224, 224])'}
+2025-10-07 08:11:52,579 - INFO - Shapes matching expected (16, 3, 224, 224): 50/50
+2025-10-07 08:11:52,579 - INFO - Testing error handling...
+2025-10-07 08:11:52,579 - ERROR - Error getting item 188: list index out of range
+2025-10-07 08:11:52,583 - WARNING - Expected error for invalid index, but got result
+2025-10-07 08:11:55,116 - WARNING - Expected error for negative index, but got result
+2025-10-07 08:11:55,120 - INFO - ==================================================
+2025-10-07 08:11:55,120 - INFO - TEST RESULTS SUMMARY
+2025-10-07 08:11:55,121 - INFO - ==================================================
+2025-10-07 08:11:55,121 - INFO - Total samples tested: 188
+2025-10-07 08:11:55,121 - INFO - Successful samples: 50
+2025-10-07 08:11:55,121 - INFO - Failed samples: 0
+2025-10-07 08:11:55,121 - INFO - Success rate: 26.60%
+2025-10-07 08:11:55,121 - INFO - Average processing time: 3.87s
+2025-10-07 08:11:55,121 - INFO - Class distribution: {'Dissimulation sac': 41, 'Dissimulation bas du corps': 3, 'Dissimulation haut du corps': 6}
+2025-10-07 08:11:55,520 - INFO - Sample 20: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 12.96s
+2025-10-07 08:11:55,669 - INFO - Visualization saved to test_results/
+2025-10-07 08:11:55,669 - INFO - Test completed successfully!
+2025-10-07 08:11:55,673 - INFO - Loader cleaned up
+2025-10-07 08:11:57,491 - INFO - Sample 21: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 2, Time: 1.97s
+2025-10-07 08:11:59,193 - INFO - Sample 22: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 4, Time: 1.70s
+2025-10-07 08:12:01,921 - INFO - Sample 23: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 2.73s
+2025-10-07 08:12:03,820 - INFO - Sample 24: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 1.90s
+2025-10-07 08:12:10,025 - INFO - Sample 25: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 2, Time: 6.20s
+2025-10-07 08:12:17,716 - INFO - Sample 26: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 2, Time: 7.69s
+2025-10-07 08:12:20,824 - INFO - Sample 27: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 3.11s
+2025-10-07 08:12:22,895 - INFO - Sample 28: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 2.07s
+2025-10-07 08:12:24,673 - INFO - Sample 29: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 4, Time: 1.78s
+2025-10-07 08:12:24,673 - INFO - Progress: 30/188 samples tested
+2025-10-07 08:12:29,293 - INFO - Sample 30: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 4.62s
+2025-10-07 08:12:32,526 - INFO - Sample 31: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 2, Time: 3.23s
+2025-10-07 08:12:42,737 - INFO - Sample 32: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 10.21s
+2025-10-07 08:12:44,214 - INFO - Sample 33: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 1.48s
+2025-10-07 08:12:48,739 - INFO - Sample 34: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 4.52s
+2025-10-07 08:12:51,306 - INFO - Sample 35: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 2.57s
+2025-10-07 08:12:54,477 - INFO - Sample 36: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 3.17s
+2025-10-07 08:12:57,291 - INFO - Sample 37: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 2.81s
+2025-10-07 08:12:59,445 - INFO - Sample 38: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 2.15s
+2025-10-07 08:13:01,247 - INFO - Sample 39: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 1.80s
+2025-10-07 08:13:01,249 - INFO - Progress: 40/188 samples tested
+2025-10-07 08:13:03,228 - INFO - Sample 40: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 1.98s
+2025-10-07 08:13:04,707 - INFO - Sample 41: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 1.48s
+2025-10-07 08:13:07,059 - INFO - Sample 42: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 2.35s
+2025-10-07 08:13:10,469 - INFO - Sample 43: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 3.41s
+2025-10-07 08:13:15,878 - INFO - Sample 44: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 5.41s
+2025-10-07 08:13:21,264 - INFO - Sample 45: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 5.38s
+2025-10-07 08:13:22,893 - INFO - Sample 46: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 1.63s
+2025-10-07 08:13:24,318 - INFO - Sample 47: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 1.42s
+2025-10-07 08:13:26,833 - INFO - Sample 48: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 2.52s
+2025-10-07 08:13:32,107 - INFO - Sample 49: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 2, Time: 5.27s
+2025-10-07 08:13:32,109 - INFO - Progress: 50/188 samples tested
+2025-10-07 08:13:38,826 - INFO - Sample 50: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 2, Time: 6.72s
+2025-10-07 08:13:46,888 - INFO - Sample 51: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 2, Time: 8.06s
+2025-10-07 08:13:48,053 - INFO - Sample 52: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 1.16s
+2025-10-07 08:13:53,894 - INFO - Sample 53: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 5.84s
+2025-10-07 08:13:55,654 - INFO - Sample 54: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 1.76s
+2025-10-07 08:13:58,183 - INFO - Sample 55: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 2.53s
+2025-10-07 08:13:59,298 - INFO - Sample 56: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 2, Time: 1.11s
+2025-10-07 08:14:00,199 - INFO - Sample 57: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 0.90s
+2025-10-07 08:14:03,800 - INFO - Sample 58: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 3.60s
+2025-10-07 08:14:10,266 - INFO - Sample 59: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 6.46s
+2025-10-07 08:14:10,266 - INFO - Progress: 60/188 samples tested
+2025-10-07 08:14:11,563 - INFO - Sample 60: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 1.30s
+2025-10-07 08:14:13,139 - INFO - Sample 61: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 1.57s
+2025-10-07 08:14:15,000 - INFO - Sample 62: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 1.86s
+2025-10-07 08:14:16,880 - INFO - Sample 63: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 1.88s
+2025-10-07 08:14:19,342 - INFO - Sample 64: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 2.46s
+2025-10-07 08:14:22,282 - INFO - Sample 65: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 2.94s
+2025-10-07 08:14:25,391 - INFO - Sample 66: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 3.11s
+2025-10-07 08:14:26,296 - INFO - Sample 67: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 0.90s
+2025-10-07 08:14:29,308 - INFO - Sample 68: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 3.01s
+2025-10-07 08:14:32,203 - INFO - Sample 69: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 2, Time: 2.89s
+2025-10-07 08:14:32,204 - INFO - Progress: 70/188 samples tested
+2025-10-07 08:14:37,890 - INFO - Sample 70: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 5.69s
+2025-10-07 08:14:54,596 - INFO - Sample 71: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 16.71s
+2025-10-07 08:14:57,263 - INFO - Sample 72: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 2.66s
+2025-10-07 08:15:00,186 - INFO - Sample 73: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 2.92s
+2025-10-07 08:15:03,096 - INFO - Sample 74: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 2.91s
+2025-10-07 08:15:20,962 - INFO - Sample 75: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 17.87s
+2025-10-07 08:15:46,159 - INFO - Sample 76: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 25.20s
+2025-10-07 08:16:16,140 - INFO - Sample 77: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 29.98s
+2025-10-07 08:16:20,582 - INFO - Sample 78: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 4.44s
+2025-10-07 08:16:21,521 - INFO - Sample 79: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 0.94s
+2025-10-07 08:16:21,523 - INFO - Progress: 80/188 samples tested
+2025-10-07 08:16:23,441 - INFO - Sample 80: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 1.92s
+2025-10-07 08:16:28,079 - INFO - Sample 81: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 4, Time: 4.64s
+2025-10-07 08:16:32,160 - INFO - Sample 82: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 4.08s
+2025-10-07 08:16:33,946 - INFO - Sample 83: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 1.79s
+2025-10-07 08:16:36,073 - INFO - Sample 84: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 2.13s
+2025-10-07 08:16:38,746 - INFO - Sample 85: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 2.67s
+2025-10-07 08:16:42,124 - INFO - Sample 86: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 3.38s
+2025-10-07 08:16:44,572 - INFO - Sample 87: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 2.45s
+2025-10-07 08:16:47,364 - INFO - Sample 88: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 2.79s
+2025-10-07 08:16:58,287 - INFO - Sample 89: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 10.92s
+2025-10-07 08:16:58,288 - INFO - Progress: 90/188 samples tested
+2025-10-07 08:17:00,669 - INFO - Sample 90: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 2.38s
+2025-10-07 08:17:02,129 - INFO - Sample 91: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 1.46s
+2025-10-07 08:17:05,084 - INFO - Sample 92: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 2.95s
+2025-10-07 08:17:07,866 - INFO - Sample 93: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 2, Time: 2.78s
+2025-10-07 08:17:09,328 - INFO - Sample 94: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 1.46s
+2025-10-07 08:17:14,138 - INFO - Sample 95: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 4.81s
+2025-10-07 08:17:15,392 - INFO - Sample 96: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 1.25s
+2025-10-07 08:17:16,914 - INFO - Sample 97: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 2, Time: 1.52s
+2025-10-07 08:17:18,253 - INFO - Sample 98: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 1.34s
+2025-10-07 08:17:19,595 - INFO - Sample 99: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 1.34s
+2025-10-07 08:17:19,595 - INFO - Progress: 100/188 samples tested
+2025-10-07 08:17:22,160 - INFO - Sample 100: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 2, Time: 2.57s
+2025-10-07 08:17:31,863 - INFO - Sample 101: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 9.70s
+2025-10-07 08:17:34,757 - INFO - Sample 102: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 2.89s
+2025-10-07 08:17:37,875 - INFO - Sample 103: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 3.12s
+2025-10-07 08:17:39,161 - INFO - Sample 104: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 1.28s
+2025-10-07 08:17:44,179 - INFO - Sample 105: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 5.02s
+2025-10-07 08:17:47,682 - INFO - Sample 106: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 3.50s
+2025-10-07 08:17:48,976 - INFO - Sample 107: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 1.29s
+2025-10-07 08:17:49,932 - INFO - Sample 108: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 0.96s
+2025-10-07 08:17:50,792 - INFO - Sample 109: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 0.86s
+2025-10-07 08:17:50,792 - INFO - Progress: 110/188 samples tested
+2025-10-07 08:17:54,536 - INFO - Sample 110: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 3.74s
+2025-10-07 08:17:57,407 - INFO - Sample 111: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 2.87s
+2025-10-07 08:17:58,692 - INFO - Sample 112: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 1.28s
+2025-10-07 08:17:59,956 - INFO - Sample 113: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 2, Time: 1.26s
+2025-10-07 08:18:01,983 - INFO - Sample 114: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 2.03s
+2025-10-07 08:18:07,505 - INFO - Sample 115: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 5.52s
+2025-10-07 08:18:14,053 - INFO - Sample 116: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 6.55s
+2025-10-07 08:18:15,356 - INFO - Sample 117: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 1.30s
+2025-10-07 08:18:26,546 - INFO - Sample 118: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 2, Time: 11.19s
+2025-10-07 08:18:29,812 - INFO - Sample 119: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 3.27s
+2025-10-07 08:18:29,812 - INFO - Progress: 120/188 samples tested
+2025-10-07 08:18:34,986 - INFO - Sample 120: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 5.17s
+2025-10-07 08:18:37,743 - INFO - Sample 121: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 2.76s
+2025-10-07 08:18:39,240 - INFO - Sample 122: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 1.50s
+2025-10-07 08:18:43,642 - INFO - Sample 123: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 4.40s
+2025-10-07 08:18:47,163 - INFO - Sample 124: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 3.52s
+2025-10-07 08:18:49,853 - INFO - Sample 125: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 2.69s
+2025-10-07 08:18:52,336 - INFO - Sample 126: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 2.48s
+2025-10-07 08:18:53,632 - INFO - Sample 127: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 1.30s
+2025-10-07 08:19:29,303 - INFO - Sample 128: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 4, Time: 35.67s
+2025-10-07 08:19:31,231 - INFO - Sample 129: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 1.93s
+2025-10-07 08:19:31,232 - INFO - Progress: 130/188 samples tested
+2025-10-07 08:19:32,693 - INFO - Sample 130: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 1.46s
+2025-10-07 08:19:37,894 - INFO - Sample 131: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 5.20s
+2025-10-07 08:19:39,226 - INFO - Sample 132: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 1.33s
+2025-10-07 08:19:41,065 - INFO - Sample 133: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 1.84s
+2025-10-07 08:19:42,304 - INFO - Sample 134: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 1.24s
+2025-10-07 08:19:45,794 - INFO - Sample 135: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 2, Time: 3.49s
+2025-10-07 08:19:50,038 - INFO - Sample 136: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 2, Time: 4.24s
+2025-10-07 08:19:51,241 - INFO - Sample 137: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 1.20s
+2025-10-07 08:19:52,640 - INFO - Sample 138: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 1.40s
+2025-10-07 08:19:54,360 - INFO - Sample 139: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 1.72s
+2025-10-07 08:19:54,360 - INFO - Progress: 140/188 samples tested
+2025-10-07 08:19:55,524 - INFO - Sample 140: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 1.16s
+2025-10-07 08:19:56,453 - INFO - Sample 141: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 0.93s
+2025-10-07 08:19:58,435 - INFO - Sample 142: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 1.98s
+2025-10-07 08:20:00,176 - INFO - Sample 143: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 1.74s
+2025-10-07 08:20:01,070 - INFO - Sample 144: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 2, Time: 0.89s
+2025-10-07 08:20:01,674 - INFO - Sample 145: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 2, Time: 0.60s
+2025-10-07 08:20:03,242 - INFO - Sample 146: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 1.57s
+2025-10-07 08:20:04,030 - INFO - Sample 147: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 0.79s
+2025-10-07 08:20:05,530 - INFO - Sample 148: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 1.50s
+2025-10-07 08:20:11,527 - INFO - Sample 149: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 6.00s
+2025-10-07 08:20:11,530 - INFO - Progress: 150/188 samples tested
+2025-10-07 08:20:15,084 - INFO - Sample 150: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 3.55s
+2025-10-07 08:20:16,252 - INFO - Sample 151: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 1.17s
+2025-10-07 08:20:17,835 - INFO - Sample 152: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 1.58s
+2025-10-07 08:20:23,657 - INFO - Sample 153: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 5.82s
+2025-10-07 08:20:29,320 - INFO - Sample 154: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 5.66s
+2025-10-07 08:20:31,294 - INFO - Sample 155: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 2, Time: 1.97s
+2025-10-07 08:20:33,160 - INFO - Sample 156: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 1.86s
+2025-10-07 08:20:35,758 - INFO - Sample 157: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 2.60s
+2025-10-07 08:20:37,360 - INFO - Sample 158: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 1.60s
+2025-10-07 08:20:39,356 - INFO - Sample 159: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 2.00s
+2025-10-07 08:20:39,356 - INFO - Progress: 160/188 samples tested
+2025-10-07 08:20:41,646 - INFO - Sample 160: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 4, Time: 2.29s
+2025-10-07 08:20:46,307 - INFO - Sample 161: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 4.66s
+2025-10-07 08:20:50,049 - INFO - Sample 162: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 3.74s
+2025-10-07 08:20:51,580 - INFO - Sample 163: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 1.53s
+2025-10-07 08:20:53,741 - INFO - Sample 164: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 2.16s
+2025-10-07 08:20:57,858 - INFO - Sample 165: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 4.12s
+2025-10-07 08:21:00,398 - INFO - Sample 166: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 2.54s
+2025-10-07 08:21:02,898 - INFO - Sample 167: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 2.50s
+2025-10-07 08:21:07,207 - INFO - Sample 168: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 4.31s
+2025-10-07 08:21:10,462 - INFO - Sample 169: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 3.25s
+2025-10-07 08:21:10,462 - INFO - Progress: 170/188 samples tested
+2025-10-07 08:21:11,466 - INFO - Sample 170: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 1.00s
+2025-10-07 08:21:12,457 - INFO - Sample 171: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 0.99s
+2025-10-07 08:21:14,376 - INFO - Sample 172: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 1.92s
+2025-10-07 08:21:21,080 - INFO - Sample 173: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 6.70s
+2025-10-07 08:21:22,776 - INFO - Sample 174: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 1.70s
+2025-10-07 08:21:25,341 - INFO - Sample 175: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 2, Time: 2.56s
+2025-10-07 08:21:29,660 - INFO - Sample 176: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 4.32s
+2025-10-07 08:21:32,919 - INFO - Sample 177: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 2, Time: 3.26s
+2025-10-07 08:21:35,186 - INFO - Sample 178: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 2.27s
+2025-10-07 08:21:37,768 - INFO - Sample 179: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 2.58s
+2025-10-07 08:21:37,768 - INFO - Progress: 180/188 samples tested
+2025-10-07 08:21:41,409 - INFO - Sample 180: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 3.64s
+2025-10-07 08:21:42,855 - INFO - Sample 181: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 1.45s
+2025-10-07 08:21:44,986 - INFO - Sample 182: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 2.13s
+2025-10-07 08:21:48,038 - INFO - Sample 183: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 3.05s
+2025-10-07 08:21:52,551 - INFO - Sample 184: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 4.51s
+2025-10-07 08:21:56,859 - INFO - Sample 185: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 4.31s
+2025-10-07 08:22:06,465 - INFO - Sample 186: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 9.60s
+2025-10-07 08:22:08,173 - INFO - Sample 187: SUCCESS - Shape: torch.Size([16, 3, 224, 224]), Target: 1, Time: 1.71s
+2025-10-07 08:22:08,174 - INFO - Testing data consistency...
+2025-10-07 08:22:08,174 - INFO - Unique frame shapes found: {'torch.Size([16, 3, 224, 224])'}
+2025-10-07 08:22:08,174 - INFO - Shapes matching expected (16, 3, 224, 224): 188/188
+2025-10-07 08:22:08,174 - INFO - Testing error handling...
+2025-10-07 08:22:08,175 - ERROR - Error getting item 188: list index out of range
+2025-10-07 08:22:08,175 - WARNING - Expected error for invalid index, but got result
+2025-10-07 08:22:09,694 - WARNING - Expected error for negative index, but got result
+2025-10-07 08:22:09,697 - INFO - ==================================================
+2025-10-07 08:22:09,697 - INFO - TEST RESULTS SUMMARY
+2025-10-07 08:22:09,697 - INFO - ==================================================
+2025-10-07 08:22:09,697 - INFO - Total samples tested: 188
+2025-10-07 08:22:09,697 - INFO - Successful samples: 188
+2025-10-07 08:22:09,697 - INFO - Failed samples: 0
+2025-10-07 08:22:09,697 - INFO - Success rate: 100.00%
+2025-10-07 08:22:09,697 - INFO - Average processing time: 3.75s
+2025-10-07 08:22:09,697 - INFO - Class distribution: {'Dissimulation sac': 160, 'Dissimulation bas du corps': 6, 'Dissimulation haut du corps': 22}
+2025-10-07 08:22:10,094 - INFO - Visualization saved to test_results/
+2025-10-07 08:22:10,094 - INFO - Test completed successfully!
+2025-10-07 08:22:10,097 - INFO - Loader cleaned up

@@ -1,0 +1,30 @@
+2025-10-06 19:50:23,808 - INFO - Found credentials from IAM Role: ec2-dev-mohammed
+2025-10-06 19:50:39,616 - INFO - Processing split='train', videos=16432 subset='full'
+[h264 @ 0x5611d453c080] SEI type 25 size 240 truncated at 35
+[h264 @ 0x5611d453c080] SEI type 25 size 240 truncated at 34
+[h264 @ 0x5611d4682d80] SEI type 5 size 284 truncated at 242
+[h264 @ 0x5611d4682d80] SEI type 5 size 284 truncated at 241
+[h264 @ 0x5611d47eac00] SEI type 5 size 277 truncated at 242
+[h264 @ 0x5611d47eac00] SEI type 5 size 277 truncated at 241
+[h264 @ 0x5611d4e1bf00] SEI type 5 size 277 truncated at 242
+[h264 @ 0x5611d4e1bf00] SEI type 5 size 277 truncated at 241
+[h264 @ 0x5611d506ec40] SEI type 5 size 284 truncated at 242
+[h264 @ 0x5611d4d12240] SEI type 25 size 128 truncated at 3
+[h264 @ 0x5611d4d12240] SEI type 25 size 128 truncated at 2
+[h264 @ 0x5611d4cbb3c0] SEI type 5 size 278 truncated at 242
+[h264 @ 0x5611d4cbb3c0] SEI type 5 size 278 truncated at 241
+[h264 @ 0x5611d4fb92c0] SEI type 5 size 282 truncated at 242
+[h264 @ 0x5611d4fb92c0] SEI type 5 size 282 truncated at 241
+[h264 @ 0x5611d52fdd00] SEI type 5 size 284 truncated at 242
+[h264 @ 0x5611d52fdd00] SEI type 5 size 284 truncated at 241
+[h264 @ 0x5611d4c13d00] SEI type 5 size 283 truncated at 242
+[h264 @ 0x5611d4c13d00] SEI type 5 size 283 truncated at 241
+2025-10-06 20:43:21,115 - INFO - Saved index to /home/ec2-user/action_detection/action_classification/precomputed_index_train.pkl (20311 entries)
+2025-10-06 20:43:21,115 - INFO - Saved filtered samples to /home/ec2-user/action_detection/action_classification/filtered_samples_train.json (20314 entries)
+2025-10-06 20:43:21,115 - INFO - Kept=20314, dropped_zero=27, dropped_short=0
+2025-10-06 20:43:21,115 - INFO - Saved issue examples to /home/ec2-user/action_detection/action_classification/issues_train.txt
+2025-10-06 20:43:37,360 - INFO - Processing split='val', videos=4113 subset='full'
+2025-10-06 20:56:31,504 - INFO - Saved index to /home/ec2-user/action_detection/action_classification/precomputed_index_val.pkl (5074 entries)
+2025-10-06 20:56:31,504 - INFO - Saved filtered samples to /home/ec2-user/action_detection/action_classification/filtered_samples_val.json (5074 entries)
+2025-10-06 20:56:31,504 - INFO - Kept=5074, dropped_zero=11, dropped_short=0
+2025-10-06 20:56:31,504 - INFO - Saved issue examples to /home/ec2-user/action_detection/action_classification/issues_val.txt

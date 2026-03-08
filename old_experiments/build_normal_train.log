@@ -1,0 +1,32 @@
+2025-10-16 13:00:24,599 - INFO - ============================================================
+2025-10-16 13:00:24,599 - INFO - Phase 1: Multi-Track Normal Mining
+2025-10-16 13:00:24,600 - INFO - ============================================================
+2025-10-16 13:00:24,600 - INFO - 
+============================================================
+2025-10-16 13:00:24,600 - INFO - Processing split: train
+2025-10-16 13:00:24,600 - INFO - ============================================================
+
+2025-10-16 13:00:24,616 - INFO - Found credentials from IAM Role: ec2-dev-mohammed
+2025-10-16 13:00:24,720 - INFO - Initialized NormalSpanBuilder for split=train
+2025-10-16 13:00:24,720 - INFO - Config: gap_threshold=2.0s, min_duration=1.5s, max_duration=10.0s
+2025-10-16 13:00:24,720 - INFO - Allow temporal overlap: True
+2025-10-16 13:00:24,720 - INFO - Building Normal spans for split=train
+2025-10-16 13:00:24,836 - ERROR - Failed to load split lookup: An error occurred (NoSuchKey) when calling the GetObject operation: The specified key does not exist.
+Traceback (most recent call last):
+  File "/home/ec2-user/action_detection/action_classification/build_normal_spans.py", line 545, in <module>
+    main()
+    ~~~~^^
+  File "/home/ec2-user/action_detection/action_classification/build_normal_spans.py", line 536, in main
+    normal_spans = builder.build_all_normal_spans()
+  File "/home/ec2-user/action_detection/action_classification/build_normal_spans.py", line 459, in build_all_normal_spans
+    split_lookup = self.load_split_lookup()
+  File "/home/ec2-user/action_detection/action_classification/build_normal_spans.py", line 107, in load_split_lookup
+    response = self.s3_client.get_object(Bucket=self.output_bucket, Key=split_key)
+  File "/home/ec2-user/miniconda3/lib/python3.13/site-packages/botocore/client.py", line 602, in _api_call
+    return self._make_api_call(operation_name, kwargs)
+           ~~~~~~~~~~~~~~~~~~~^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/ec2-user/miniconda3/lib/python3.13/site-packages/botocore/context.py", line 123, in wrapper
+    return func(*args, **kwargs)
+  File "/home/ec2-user/miniconda3/lib/python3.13/site-packages/botocore/client.py", line 1078, in _make_api_call
+    raise error_class(parsed_response, operation_name)
+botocore.errorfactory.NoSuchKey: An error occurred (NoSuchKey) when calling the GetObject operation: The specified key does not exist.

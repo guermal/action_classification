@@ -1,0 +1,78 @@
+{
+  "train_losses": [
+    0.948887399598664,
+    0.8896339337031046
+  ],
+  "val_losses": [
+    0.9556790106027873,
+    0.9296461712008297
+  ],
+  "train_accuracies": [
+    0.4730392156862745,
+    0.5122549019607843
+  ],
+  "val_accuracies": [
+    0.4403823413480489,
+    0.4729996058336618
+  ],
+  "config": {
+    "ACTION_IDS": {
+      "Normal": 0,
+      "Dissimulation sac": 1,
+      "Dissimulation haut du corps": 2,
+      "Dissimulation bas du corps": 3
+    },
+    "ANNOTATION_FILE": "train.json",
+    "BATCH_SIZE": 8,
+    "DROPOUT": 0.5,
+    "EPOCHS": 2,
+    "FRAME_SIZE": [
+      224,
+      224
+    ],
+    "I3D_PRETRAINED_PATH": "s3://veesion-data-analyses/sandbox/mohammed/pretrained_weights/rgb_imagenet.pt",
+    "ID_TO_ACTION": {
+      "0": "Normal",
+      "1": "Dissimulation sac",
+      "2": "Dissimulation haut du corps",
+      "3": "Dissimulation bas du corps"
+    },
+    "LEARNING_RATE": 0.0001,
+    "MEAN": [
+      0.485,
+      0.456,
+      0.406
+    ],
+    "MODEL_DEPTH": 50,
+    "MODEL_SIZE": "M",
+    "MODEL_TYPE": "x3d",
+    "NUM_CLASSES": 4,
+    "NUM_WORKERS": 8,
+    "OUTPUT_BUCKET": "veesion-data-analyses",
+    "PREFIX_GROUNDING": "gemini_fine_tuning/32k/grounding_results/",
+    "PREFIX_LABELS": "sandbox/mohammed/labels/",
+    "PREFIX_RESULTS": "gemini_fine_tuning/32k/people_masks/",
+    "PREFIX_VIDEOS": "Simone_28_full/videos",
+    "RESNEXT_PRETRAINED_PATH": "s3://veesion-data-analyses/sandbox/mohammed/pretrained_weights/resnext-101-kinetics.pth",
+    "S3_CHECKPOINT_BASE": "s3://veesion-data-analyses/sandbox/mohammed/checkpoints",
+    "SOURCE_BUCKET": "scalable-training-dataset",
+    "STD": [
+      0.229,
+      0.224,
+      0.225
+    ],
+    "TRAIN_LABEL_DIR": "sandbox/mohammed/labels/train/",
+    "TRAIN_SUBSET": "tiny",
+    "USE_FULL_IMAGE": true,
+    "USE_SPLIT_LOADER": true,
+    "VAL_LABEL_DIR": "sandbox/mohammed/labels/val/",
+    "VIT_FREEZE_BACKBONE": false,
+    "VIT_MODEL_NAME": "ViT-L-14-336",
+    "VIT_PRETRAINED": "openai",
+    "VIT_SSL_CHECKPOINT": "/home/ec2-user/ssl_training/outputs/simclr_vitl14_336/checkpoints/last.pt",
+    "WEIGHT_DECAY": 1e-05,
+    "WORK_MEMORY_LENGTH": 16,
+    "WORK_MEMORY_SAMPLE_RATE": 1,
+    "X3D_PRETRAINED_PATH": "s3://veesion-data-analyses/sandbox/mohammed/pretrained_weights/x3d_multigrid_kinetics_fb_pretrained.pt"
+  }
+}

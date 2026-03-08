@@ -1,0 +1,80 @@
+Examples with NO frames for track within timespan (first up to 50):
+video=theft_be-ad-3000-brusselsestraat-31_2022-02-25_cam_125_17h11m32s_exploitable_sequence_0_split_0 track=1 class=Dissimulation sac time=[11.00,13.00] fps=15.000 frames=[165,195] valid_count=0
+video=theft_g20-ordener_2020-08-18_cam_12_2_09h39m03s_exploitable_sequence_0_split_0 track=53 class=Dissimulation sac time=[25.00,27.00] fps=25.000 frames=[625,675] valid_count=0
+video=3151b38c-70d7-4e79-aaf7-3e98560a468a_exploitable_sequence_0_split_0 track=2 class=Dissimulation sac time=[9.00,11.00] fps=12.353 frames=[111,136] valid_count=0
+video=theft_u-signac_2022-06-25_cam_19_13h47m24s_exploitable_sequence_0_split_0 track=6 class=Dissimulation sac time=[9.00,11.00] fps=8.017 frames=[72,89] valid_count=0
+video=94d70c6e-95c1-537f-b016-c15eafbfc1de_exploitable_sequence_0_split_0 track=85 class=Dissimulation sac time=[13.00,15.00] fps=11.999 frames=[155,180] valid_count=0
+video=theft_fr-u-93350-leclerc-89_2022-02-03_cam_26_19h40m52s_exploitable_sequence_0_split_0 track=4 class=Dissimulation sac time=[13.00,16.00] fps=12.000 frames=[156,191] valid_count=0
+video=theft_fr-carr-08000-carre-15_2022-06-15_cam_21_17h57m55s_exploitable_sequence_0_split_0 track=396 class=Dissimulation sac time=[12.00,14.00] fps=25.025 frames=[300,351] valid_count=0
+video=b70d4304-2673-57c4-a727-627b66f02035_exploitable_sequence_0_split_0 track=50 class=Dissimulation sac time=[11.00,13.00] fps=8.401 frames=[92,110] valid_count=0
+video=06cffa45-81d4-5198-bc72-fc550d59e1ba_exploitable_sequence_0_split_0 track=1 class=Dissimulation sac time=[7.00,9.00] fps=15.472 frames=[108,140] valid_count=0
+video=f0ed16a1-9a81-5b15-a82f-44b58020f0d0_exploitable_sequence_0_split_0 track=5 class=Dissimulation sac time=[0.00,2.00] fps=6.238 frames=[0,13] valid_count=0
+video=172cc4ee-d336-4815-b21f-4e8c6512635c_exploitable_sequence_0_split_0 track=28 class=Dissimulation sac time=[0.00,1.00] fps=15.126 frames=[0,16] valid_count=0
+video=43e729d6-acd9-5186-ad12-ff90c497b27f_exploitable_sequence_0_split_0 track=39 class=Dissimulation sac time=[11.00,13.00] fps=5.972 frames=[65,78] valid_count=0
+video=theft_u-soult_2021-04-09_cam_105_18h16m16s_exploitable_sequence_0_split_0 track=76 class=Dissimulation sac time=[8.00,9.00] fps=12.000 frames=[96,108] valid_count=0
+video=8aa1b607-e491-542b-8e19-f5cbae6c313d_exploitable_sequence_0_split_0 track=1 class=Dissimulation sac time=[12.00,14.00] fps=11.999 frames=[143,168] valid_count=0
+video=aa62680c-4496-4dbd-8eb3-80fa11e980a7_exploitable_sequence_0_split_0 track=1 class=Dissimulation sac time=[8.00,10.00] fps=12.010 frames=[96,121] valid_count=0
+video=0c9d233e-cb79-5238-8dfb-3adb0a42d33d_exploitable_sequence_0_split_0 track=60 class=Dissimulation sac time=[17.00,19.50] fps=11.974 frames=[203,234] valid_count=0
+video=b3e21708-1d1b-4966-b4aa-44e8968380f7_exploitable_sequence_0_split_0 track=11 class=Dissimulation sac time=[0.00,2.00] fps=15.391 frames=[0,31] valid_count=0
+video=5efdec88-e7d6-4083-b0e8-7a0db2901ec4_exploitable_sequence_0_split_0 track=25 class=Dissimulation sac time=[12.00,13.30] fps=25.000 frames=[300,333] valid_count=0
+video=theft_carr-ermont_2020-11-22_cam_5_11h47m19s_exploitable_sequence_0_split_0 track=4 class=Dissimulation sac time=[0.00,1.00] fps=15.000 frames=[0,15] valid_count=0
+video=theft_carrefour-sofreydis_2020-12-12_cam_13_11h54m06s_exploitable_sequence_0_split_0 track=28 class=Dissimulation sac time=[13.00,14.00] fps=25.000 frames=[325,350] valid_count=0
+video=e485cc04-aabb-5270-99de-dbb6f9fe010a_exploitable_sequence_0_split_0 track=101 class=Dissimulation sac time=[12.00,13.00] fps=25.000 frames=[300,325] valid_count=0
+video=theft_cinqfermes-secretan_2020-04-03_cam_4_2_11h09m19s_exploitable_sequence_0_split_0 track=1 class=Dissimulation sac time=[9.00,11.00] fps=15.000 frames=[135,165] valid_count=0
+video=3e2dc25d-58a4-5694-b248-d7e487a89c7c_exploitable_sequence_0_split_0 track=108 class=Dissimulation sac time=[12.00,15.00] fps=12.000 frames=[144,180] valid_count=0
+video=7ec4bf74-a811-468b-b194-7f4f1cc442d0_exploitable_sequence_0_split_0 track=70 class=Dissimulation sac time=[6.00,8.00] fps=15.574 frames=[93,125] valid_count=0
+video=b22cdbe0-dfbc-521f-9a8b-113c9ed2017a_exploitable_sequence_0_split_0 track=63 class=Dissimulation haut du corps time=[10.00,12.00] fps=12.507 frames=[125,151] valid_count=0
+video=theft_naturalia-tocqueville_2021-08-24_cam_6_19h23m57s_exploitable_sequence_0_split_0 track=42 class=Dissimulation bas du corps time=[8.00,10.00] fps=15.000 frames=[120,150] valid_count=0
+video=theft_casino-st-didier_2021-05-09_cam_20_1_18h35m09s_exploitable_sequence_0_split_0 track=34 class=Dissimulation sac time=[11.00,12.00] fps=5.917 frames=[65,71] valid_count=0
+
+Examples with PARTIAL coverage (track not present in all frames) (first up to 50):
+video=91de9eb1-8f3d-4deb-a2aa-c844c29c27d2_exploitable_sequence_0_split_0 track=7 class=Dissimulation sac time=[0.00,13.00] fps=6.170 frames=[0,81] valid_count=49 missing_sample=[0, 1, 2, 3, 4]
+video=theft_carr-wattignies_2021-02-10_cam_18_08h52m01s_exploitable_sequence_0_split_0 track=18 class=Dissimulation sac time=[10.00,16.00] fps=6.000 frames=[60,96] valid_count=30 missing_sample=[60, 61, 64, 65, 66]
+video=383165fe-9d8f-54e1-bbe3-20a4bfb5c471_exploitable_sequence_0_split_0 track=1 class=Dissimulation sac time=[8.00,19.50] fps=25.164 frames=[201,491] valid_count=285 missing_sample=[]
+video=c31f51cd-99a4-516c-8f96-4a8bcf69dcfe_exploitable_sequence_0_split_0 track=30 class=Dissimulation sac time=[5.00,12.00] fps=11.978 frames=[59,144] valid_count=50 missing_sample=[59, 60, 61, 62, 63]
+video=c31f51cd-99a4-516c-8f96-4a8bcf69dcfe_exploitable_sequence_0_split_0 track=56 class=Dissimulation sac time=[13.00,19.00] fps=11.978 frames=[155,228] valid_count=68 missing_sample=[155, 156, 157, 158, 159]
+video=91aa8454-11ea-5f6f-8159-df0f08b0a115_exploitable_sequence_0_split_0 track=32 class=Dissimulation bas du corps time=[10.00,19.90] fps=6.000 frames=[60,119] valid_count=49 missing_sample=[60, 61, 62, 63, 64]
+video=theft_u-issoire_2020-12-01_cam_10_1_18h42m35s_exploitable_sequence_0_split_0 track=54 class=Dissimulation sac time=[15.00,18.00] fps=12.000 frames=[180,216] valid_count=24 missing_sample=[]
+video=c8cb771d-339f-5504-9240-c195abbacaff_exploitable_sequence_0_split_0 track=3 class=Dissimulation sac time=[0.00,20.00] fps=11.999 frames=[0,240] valid_count=198 missing_sample=[0, 1]
+video=566acade-2424-4b51-b03f-20937b62b96b_exploitable_sequence_0_split_0 track=1 class=Dissimulation sac time=[6.00,17.00] fps=11.897 frames=[71,203] valid_count=110 missing_sample=[80, 81, 82, 83, 84]
+video=1e64bde4-1b75-44c2-8322-b0875de2a2ff_exploitable_sequence_0_split_0 track=7 class=Dissimulation sac time=[4.00,8.00] fps=29.201 frames=[116,234] valid_count=103 missing_sample=[127, 128, 129, 130]
+video=theft_fprix-odeserres_2020-04-14_cam_16_17h55m35s_exploitable_sequence_0_split_0 track=22 class=Dissimulation sac time=[5.00,10.00] fps=15.732 frames=[78,158] valid_count=74 missing_sample=[]
+video=0eaa3f56-02fd-54ec-82b5-636419569b9b_exploitable_sequence_0_split_0 track=9 class=Dissimulation sac time=[9.00,19.90] fps=11.967 frames=[107,238] valid_count=104 missing_sample=[]
+video=529cd19d-42b3-4b61-a97d-8dec81788bda_exploitable_sequence_0_split_0 track=32 class=Dissimulation sac time=[6.00,12.00] fps=10.543 frames=[63,127] valid_count=45 missing_sample=[]
+video=5df3c9ba-038a-5910-a8e0-3de099520164_exploitable_sequence_0_split_0 track=65 class=Dissimulation sac time=[12.00,19.00] fps=15.294 frames=[183,291] valid_count=107 missing_sample=[183, 188]
+video=331e7cea-1fcd-4e7c-a48e-87d69a345c26_exploitable_sequence_0_split_0 track=2 class=Dissimulation sac time=[6.00,12.00] fps=11.998 frames=[71,144] valid_count=68 missing_sample=[]
+video=theft_fr-u-72000-republique_2021-11-12_cam_10_17h36m58s_exploitable_sequence_0_split_0 track=23 class=Dissimulation sac time=[10.00,14.00] fps=10.920 frames=[109,153] valid_count=12 missing_sample=[121, 122, 123]
+video=02f94a26-177c-432c-89d6-b2ed3b0bd0b0_exploitable_sequence_0_split_0 track=1 class=Dissimulation sac time=[3.00,10.00] fps=15.433 frames=[46,155] valid_count=106 missing_sample=[50, 52, 53]
+video=36d14956-552f-52f0-b9e2-75a6ac7115c5_exploitable_sequence_0_split_0 track=2 class=Dissimulation sac time=[12.00,13.00] fps=14.988 frames=[179,195] valid_count=15 missing_sample=[]
+video=37e7120d-fba5-4ec7-a3a3-b83849e660a6_exploitable_sequence_0_split_0 track=4 class=Dissimulation sac time=[2.00,8.00] fps=10.344 frames=[20,83] valid_count=60 missing_sample=[20, 31, 32, 33]
+video=theft_natureo-livry_2020-07-23_cam_13_15h47m07s_exploitable_sequence_0_split_0 track=5 class=Dissimulation sac time=[0.00,5.00] fps=15.000 frames=[0,75] valid_count=28 missing_sample=[0, 1, 2, 3, 4]
+video=c7ee7f4e-ebd8-5f07-9d25-e7ba1cf1f9d6_exploitable_sequence_0_split_0 track=4 class=Dissimulation sac time=[8.00,11.00] fps=10.225 frames=[81,113] valid_count=32 missing_sample=[]
+video=theft_fprix-tolbiac_2020-08-29_cam_12_12h13m18s_exploitable_sequence_0_split_0 track=42 class=Dissimulation sac time=[5.00,9.00] fps=15.635 frames=[78,141] valid_count=36 missing_sample=[78, 79, 80, 81, 82]
+video=theft_mx-halles_2020-03-15_cam_6_1_19h38m03s_exploitable_sequence_0_split_0 track=87 class=Dissimulation sac time=[42.00,46.00] fps=25.000 frames=[1050,1150] valid_count=49 missing_sample=[1050, 1051, 1052, 1053, 1054]
+video=theft_cinqfermes-secretan_2020-05-24_cam_15_1_11h49m04s_exploitable_sequence_0_split_0 track=89 class=Dissimulation sac time=[11.00,22.00] fps=25.000 frames=[275,550] valid_count=37 missing_sample=[275, 276, 277, 278, 279]
+video=bf540dbf-34fe-527a-8bf2-f685d53fa884_exploitable_sequence_0_split_0 track=21 class=Dissimulation sac time=[0.00,19.90] fps=20.000 frames=[0,398] valid_count=111 missing_sample=[0, 1, 2, 3, 4]
+video=9fa2d708-c87a-5dd6-83b2-ad86a8de1f31_exploitable_sequence_0_split_0 track=21 class=Dissimulation sac time=[0.00,14.00] fps=15.625 frames=[0,219] valid_count=80 missing_sample=[0, 1, 2, 3, 4]
+video=c9cbc0ef-552a-4421-9261-7c57f811f6ac_exploitable_sequence_0_split_0 track=1 class=Dissimulation sac time=[7.00,13.00] fps=11.980 frames=[83,156] valid_count=73 missing_sample=[]
+video=20a15797-f7ad-502e-bc4e-82c508b30d0a_exploitable_sequence_0_split_0 track=6 class=Dissimulation sac time=[0.00,13.00] fps=12.001 frames=[0,157] valid_count=127 missing_sample=[0, 1, 2, 3, 4]
+video=6b4f3cff-0649-5e73-919d-dfb28b1b5f53_exploitable_sequence_0_split_0 track=2 class=Dissimulation sac time=[7.00,21.00] fps=11.999 frames=[83,252] valid_count=168 missing_sample=[83, 89]
+video=theft_uk-spar-sa413qf-presellistores_2022-06-30_cam_3_09h39m20s_exploitable_sequence_0_split_0 track=34 class=Dissimulation sac time=[12.00,18.00] fps=25.000 frames=[300,449] valid_count=149 missing_sample=[]
+video=theft_spar-gambetta_2021-06-11_cam_4_17h01m13s_exploitable_sequence_0_split_0 track=126 class=Dissimulation sac time=[2.00,14.00] fps=15.012 frames=[30,211] valid_count=34 missing_sample=[30, 31, 32, 33, 34]
+video=theft_fprix-chine_2020-08-03_cam_10_12h26m47s_exploitable_sequence_0_split_0 track=42 class=Dissimulation sac time=[6.00,11.00] fps=50.000 frames=[300,550] valid_count=47 missing_sample=[300, 301, 302, 303, 304]
+video=ae94f562-d175-5f2a-88ac-98aa25e375d8_exploitable_sequence_0_split_0 track=13 class=Dissimulation sac time=[4.00,10.00] fps=12.011 frames=[48,121] valid_count=40 missing_sample=[51, 52, 57, 58, 59]
+video=77a37afc-2d50-451d-ab95-7384f5a6f253_exploitable_sequence_0_split_0 track=12 class=Dissimulation bas du corps time=[0.00,10.00] fps=25.000 frames=[0,250] valid_count=70 missing_sample=[0, 1, 2, 3, 4]
+video=2b5207e6-b77d-556d-9d94-9d41c20735dc_exploitable_sequence_0_split_0 track=1 class=Dissimulation sac time=[4.00,12.00] fps=9.926 frames=[39,120] valid_count=58 missing_sample=[]
+video=3bcd0d32-4f48-46f2-bdb6-4eed2cc6c741_exploitable_sequence_0_split_0 track=46 class=Dissimulation sac time=[5.00,8.00] fps=12.471 frames=[62,100] valid_count=11 missing_sample=[73, 74, 75, 76]
+video=19d0eb61-82c2-5da1-a4d3-22cbde97a58c_exploitable_sequence_0_split_0 track=15 class=Dissimulation haut du corps time=[0.00,15.00] fps=11.952 frames=[0,180] valid_count=108 missing_sample=[0, 1, 2, 3, 4]
+video=bd3e476e-98c2-4a37-8204-7a4d97388ef1_exploitable_sequence_0_split_0 track=50 class=Dissimulation sac time=[6.00,9.00] fps=12.534 frames=[75,113] valid_count=20 missing_sample=[75, 76, 77, 78, 79]
+video=da7c25c5-fa85-5e8e-86d8-13f78b249e79_exploitable_sequence_0_split_0 track=27 class=Dissimulation sac time=[2.00,13.00] fps=9.939 frames=[19,130] valid_count=107 missing_sample=[19]
+video=282b486e-3ee0-4ddd-b113-58a217610784_exploitable_sequence_0_split_0 track=16 class=Dissimulation sac time=[5.00,9.00] fps=11.994 frames=[59,108] valid_count=19 missing_sample=[59, 60, 61, 62, 63]
+video=af469972-ba8b-438d-9889-3449ad68daee_exploitable_sequence_0_split_0 track=33 class=Dissimulation sac time=[5.00,9.00] fps=25.078 frames=[125,226] valid_count=72 missing_sample=[125, 126, 127, 133, 134]
+video=f274340c-b167-5808-8857-9f7e8510a543_exploitable_sequence_0_split_0 track=53 class=Dissimulation sac time=[9.00,12.00] fps=12.011 frames=[108,145] valid_count=33 missing_sample=[108, 109, 110, 111, 112]
+video=883a9196-d6be-5aee-9d9b-a68d07f79f8f_exploitable_sequence_0_split_0 track=8 class=Dissimulation sac time=[10.00,23.00] fps=6.033 frames=[60,139] valid_count=65 missing_sample=[60, 61, 62, 63, 64]
+video=c2bd353c-a84f-5bd9-9c49-1e2740c4dd19_exploitable_sequence_0_split_0 track=64 class=Dissimulation sac time=[12.00,19.50] fps=15.304 frames=[183,299] valid_count=45 missing_sample=[]
+video=theft_biocoop-asniere_2020-12-09_cam_2_16h57m46s_exploitable_sequence_0_split_0 track=94 class=Dissimulation sac time=[8.00,10.00] fps=25.000 frames=[200,250] valid_count=30 missing_sample=[200, 201, 202, 203, 204]
+video=71d92ea2-1c8c-5def-a24b-7f61c1f222ee_exploitable_sequence_0_split_0 track=2 class=Dissimulation sac time=[10.00,17.00] fps=10.000 frames=[100,170] valid_count=34 missing_sample=[101, 102, 103]
+video=58ad913d-c7db-4674-96f1-7340641b69d5_exploitable_sequence_0_split_0 track=1 class=Dissimulation sac time=[5.00,9.00] fps=25.107 frames=[125,226] valid_count=98 missing_sample=[]
+video=b625e4e6-8fc7-51d9-b4cd-861b4eecadab_exploitable_sequence_0_split_0 track=22 class=Dissimulation sac time=[0.00,15.00] fps=25.070 frames=[0,377] valid_count=212 missing_sample=[0, 1, 2, 3, 4]
+video=f38eaeaa-336b-4a1e-8e3e-518caafaaffc_exploitable_sequence_0_split_0 track=1 class=Dissimulation sac time=[0.00,14.00] fps=12.013 frames=[0,169] valid_count=72 missing_sample=[]
+video=theft_g20-ordener_2020-10-12_cam_15_2_19h50m32s_exploitable_sequence_0_split_0 track=1 class=Dissimulation sac time=[5.00,10.00] fps=25.000 frames=[125,250] valid_count=113 missing_sample=[]

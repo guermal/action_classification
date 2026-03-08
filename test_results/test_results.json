@@ -1,0 +1,26 @@
+{
+  "test_summary": {
+    "total_samples": 188,
+    "successful_samples": 188,
+    "failed_samples": 0,
+    "success_rate": 100.0
+  },
+  "performance_metrics": {
+    "avg_processing_time": 3.7535003017871937,
+    "min_processing_time": 0.6043603420257568,
+    "max_processing_time": 35.67051339149475,
+    "std_processing_time": 4.284877560344123
+  },
+  "data_analysis": {
+    "class_distribution": {
+      "Dissimulation sac": 160,
+      "Dissimulation bas du corps": 6,
+      "Dissimulation haut du corps": 22
+    },
+    "unique_frame_shapes": [
+      "torch.Size([16, 3, 224, 224])"
+    ],
+    "videos_processed": 162
+  },
+  "errors": []
+}

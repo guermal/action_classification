@@ -1,0 +1,52 @@
+{
+  "split": "val",
+  "orphan_train_ratio": 0.8,
+  "bbox_variant": {
+    "variant": "bbox-safe",
+    "total_samples": 12917,
+    "class_counts": {
+      "Dissimulation haut du corps": 395,
+      "Normal": 7843,
+      "Dissimulation sac": 4469,
+      "Dissimulation bas du corps": 210
+    },
+    "class_ratios": {
+      "Dissimulation haut du corps": 0.030579856003716033,
+      "Normal": 0.607184330726949,
+      "Dissimulation sac": 0.34597816830533407,
+      "Dissimulation bas du corps": 0.01625764496400093
+    },
+    "normal_breakdown": {
+      "empty_grounding_video": 3199,
+      "bystander_during_action": 3406,
+      "bystander_before_action": 648,
+      "bystander_after_action": 590
+    },
+    "unique_videos": 7233,
+    "normal_unique_videos": 3127
+  },
+  "fullframe_variant": {
+    "variant": "full-frame-safe",
+    "total_samples": 8635,
+    "class_counts": {
+      "Dissimulation sac": 4469,
+      "Normal": 3561,
+      "Dissimulation bas du corps": 210,
+      "Dissimulation haut du corps": 395
+    },
+    "class_ratios": {
+      "Dissimulation sac": 0.517544875506659,
+      "Normal": 0.41239143022582514,
+      "Dissimulation bas du corps": 0.024319629415170817,
+      "Dissimulation haut du corps": 0.045744064852345105
+    },
+    "normal_breakdown": {
+      "empty_grounding_video": 3199,
+      "bystander_after_action": 185,
+      "bystander_before_action": 177
+    },
+    "unique_videos": 5849,
+    "normal_unique_videos": 1743
+  },
+  "excluded_overlapping": 4282
+}

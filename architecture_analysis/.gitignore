@@ -1,0 +1,29 @@
+# Ignore generated outputs
+outputs/*.png
+outputs/*.onnx
+outputs/*.pdf
+outputs/*.txt
+outputs/*.csv
+outputs/*.md
+
+# But keep the directory
+!outputs/.gitkeep
+
+# Python cache
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+
+# Temporary files
+temp_*
+*.tmp
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+
